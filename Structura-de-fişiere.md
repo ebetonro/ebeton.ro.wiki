@@ -7,3 +7,4 @@ La momentul ăsta am gândit următoarea structură de directoare principale:
 * \modules
 * \themes
 * \translations
+* \uploads
