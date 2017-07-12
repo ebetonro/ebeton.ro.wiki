@@ -1,5 +1,6 @@
 # Structura de fişiere
 La momentul ăsta am gândit următoarea structură de directoare principale:
+`
 \
 \classes
 \controllers 
@@ -7,3 +8,4 @@ La momentul ăsta am gândit următoarea structură de directoare principale:
 \modules
 \themes
 \translations
+`
